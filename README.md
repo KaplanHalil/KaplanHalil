@@ -33,7 +33,7 @@ I study the security of symmetric primitives: cryptanalysis of block ciphers,
 MILP  modeling of algebraic and structural attacks, S-box design and
 testing, and formal verification of security protocols with the Tamarin prover.
 Outside the lab I build local-first tools for the
-[Omarchy](https://omarchy.org/) Linux desktop.
+[Omarchy](https://omarchy.org/) Linux desktop and macOS.
 
 ## Cryptography & research
 
@@ -47,70 +47,20 @@ Outside the lab I build local-first tools for the
 | [Tamarin](https://github.com/KaplanHalil/Tamarin) | Protocol analysis with the Tamarin prover: examples, notes and a formal MKA verification | Tamarin&nbsp;·&nbsp;LaTeX |
 | [chirag](https://github.com/KaplanHalil/chirag) | Retrieval-augmented generation applied to cryptography research | Python |
 
-## Omarchy & desktop
+## Desktop tools
 
-Native [Quickshell](https://quickshell.org/) widgets and local-first tools for
-[Omarchy](https://omarchy.org/).
+Native [Quickshell](https://quickshell.org/) widgets for [Omarchy](https://omarchy.org/), and their macOS counterparts.
 
-<table>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/KaplanHalil/omarchy-compact-workspaces">
-        <img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-compact-workspaces/main/preview.png" width="220" alt="Compact Workspaces gap-free workspace pills in the Omarchy bar">
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/KaplanHalil/omarchy-compact-workspaces">Compact Workspaces</a></strong><br>
-      Workspace pills that close Hyprland's id gaps, with real application
-      icons and square theme-bordered chips.<br><br>
-      <code>io.github.kaplanhalil.compact-workspaces</code><br>
-      <sub>QML · Quickshell · MIT</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/KaplanHalil/omarchy-topstats">
-        <img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-topstats/main/preview.png" width="220" alt="TopStats CPU, GPU, RAM and network meters in the Omarchy bar">
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/KaplanHalil/omarchy-topstats">TopStats</a></strong><br>
-      CPU, GPU, RAM and network meters in the bar, with capacity bars,
-      two-minute history charts, top processes and uptime.<br><br>
-      <code>io.github.kaplanhalil.topstats</code><br>
-      <sub>QML · Quickshell · MIT</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/KaplanHalil/omarchy-quick-drawer">
-        <img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-quick-drawer/main/preview.png" width="220" alt="Quick Drawer quick-toggle drawer in the Omarchy bar">
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/KaplanHalil/omarchy-quick-drawer">Quick Drawer</a></strong><br>
-      Caffeine, night light, do-not-disturb, screensaver and suspend behind one
-      bar mark, plus panel shortcuts and custom command tiles from a catalogue.<br><br>
-      <code>io.github.kaplanhalil.quickdrawer</code><br>
-      <sub>QML · Quickshell · MIT</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="34%" valign="top">
-      <a href="https://github.com/KaplanHalil/omarchy-sync-plugin">
-        <img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-sync-plugin/main/preview.png" width="220" alt="Omarchy Sync panel with publish and apply groups">
-      </a>
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/KaplanHalil/omarchy-sync-plugin">Omarchy Sync</a></strong><br>
-      Publish and apply your Omarchy config through a private git repo, with
-      category filters, backups and one-click undo.<br><br>
-      <code>io.github.kaplanhalil.sync</code><br>
-      <sub>QML · Python · MIT</sub>
-    </td>
-  </tr>
-</table>
+| | Omarchy |
+|---|---|
+| <a href="https://github.com/KaplanHalil/omarchy-compact-workspaces"><img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-compact-workspaces/main/preview.png" width="120" alt="Compact Workspaces"></a> | **[Compact Workspaces](https://github.com/KaplanHalil/omarchy-compact-workspaces)**<br><sub>Gap-free workspace pills with app icons · QML</sub> |
+| <a href="https://github.com/KaplanHalil/omarchy-topstats"><img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-topstats/main/preview.png" width="120" alt="TopStats"></a> | **[TopStats](https://github.com/KaplanHalil/omarchy-topstats)**<br><sub>CPU, GPU, RAM and network meters with history and top apps · QML</sub> |
+| <a href="https://github.com/KaplanHalil/omarchy-quick-drawer"><img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-quick-drawer/main/preview.png" width="120" alt="Quick Drawer"></a> | **[Quick Drawer](https://github.com/KaplanHalil/omarchy-quick-drawer)**<br><sub>Caffeine, night light, DND and custom toggles in one drawer · QML</sub> |
+| <a href="https://github.com/KaplanHalil/omarchy-sync-plugin"><img src="https://raw.githubusercontent.com/KaplanHalil/omarchy-sync-plugin/main/preview.png" width="120" alt="Omarchy Sync"></a> | **[Omarchy Sync](https://github.com/KaplanHalil/omarchy-sync-plugin)**<br><sub>Publish and apply your config via a private git repo · QML · Python</sub> |
 
+| | macOS |
+|---|---|
+| <a href="https://github.com/KaplanHalil/macos-topstats"><img src="https://raw.githubusercontent.com/KaplanHalil/macos-topstats/main/docs/card.png" width="120" alt="TopStats for macOS"></a> | **[TopStats for macOS](https://github.com/KaplanHalil/macos-topstats)**<br><sub>Menu bar CPU, GPU, memory and network monitor with per-cluster core colours · Swift · SwiftUI</sub> |
 
 ## Writing & talks
 
