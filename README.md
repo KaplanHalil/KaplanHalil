@@ -61,6 +61,7 @@ Native [Quickshell](https://quickshell.org/) widgets for [Omarchy](https://omarc
 | | macOS |
 |---|---|
 | <a href="https://github.com/KaplanHalil/macos-topstats"><img src="https://raw.githubusercontent.com/KaplanHalil/macos-topstats/main/docs/card.png" width="120" alt="TopStats for macOS"></a> | **[TopStats for macOS](https://github.com/KaplanHalil/macos-topstats)**<br><sub>Menu bar CPU, GPU, memory and network monitor with per-cluster core colours · Swift · SwiftUI</sub> |
+| <a href="https://github.com/KaplanHalil/mektum"><img src="https://raw.githubusercontent.com/KaplanHalil/mektum/main/Resources/AppIcon.png" width="120" alt="Mektum"></a> | **[Mektum](https://github.com/KaplanHalil/mektum)**<br><sub>Encrypted vault: AES-256-GCM files viewed in memory only, hidden from Finder, panic shortcut · Swift · SwiftUI</sub> |
 
 ## Writing & talks
 
